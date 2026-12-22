@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regalo de Fiestas</title>
+<meta name="claude:search" content="Tienda navideña de una sola página para pedir a domicilio un regalo de dos vinos, Asti Spumante y Ménage à Trois, con moños rojos. Muestra fotos, videos, maridaje y un formulario que calcula el total y prepara el pedido para WhatsApp. Diseño en rojo listón, verde pino y crema con luces navideñas. Landing page de vinos.">
+<meta name="description" content="Asti Spumante y Ménage à Trois Red Blend en bolsa de regalo con moños rojos, a domicilio esta temporada navideña. $570.">
+<meta name="theme-color" content="#a5101d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Regalo de Fiestas: dos vinos con moño, a domicilio">
+<meta property="og:description" content="Asti Spumante y Ménage à Trois en bolsa de regalo. $570.">
+<meta property="og:image" content="assets/img/compartir.jpg">
+<link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="barra">
+  <a class="marca" href="#inicio">
+    <svg viewBox="0 0 48 32" aria-hidden="true"><use href="#mono"/></svg>
+    Regalo de Fiestas
+  </a>
+  <nav aria-label="Principal">
+    <a href="#regalo">El regalo</a>
+    <a href="#maridaje">Maridaje</a>
+    <a href="#entrega">Entrega</a>
+    <a href="#preguntas">Preguntas</a>
+  </nav>
+  <a class="boton chico" href="#pedido">Pedir</a>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mono" viewBox="0 0 48 32">
+    <path d="M22 13 13 31l-3-5-6 1L18 11zM26 13l9 18 3-5 6 1L30 11z" fill="currentColor" opacity=".72"/>
+    <path d="M22 11C15 1 5-1 2 3s-1 13 3 15 13-1 17-5zM26 11C33 1 43-1 46 3s1 13-3 15-13-1-17-5z" fill="currentColor"/>
+    <rect x="19.5" y="7" width="9" height="9" rx="3" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<main id="contenido">
+  <section class="portada" id="inicio">
+    <svg class="luces" id="luces" aria-hidden="true"></svg>
+    <div class="nieve" id="nieve" aria-hidden="true"></div>
+    <div class="portada-texto">
+      <h1>Dos vinos con moño rojo, hasta tu puerta</h1>
+      <p class="entrada">Un espumoso para brindar y un tinto para la cena, en bolsa de regalo y listos para poner bajo el árbol.</p>
+      <p class="precio"><strong data-precio>$570</strong> <span>el regalo con las dos botellas</span></p>
+      <div class="acciones">
+        <a class="boton claro" href="#pedido">Hacer mi pedido</a>
+        <a class="enlace" href="#regalo">Ver qué incluye</a>
+      </div>
+      <p class="cuenta" id="cuenta">Solo por esta temporada decembrina</p>
+    </div>
+    <figure class="portada-foto">
+      <img src="assets/img/regalo.webp" width="1200" height="1486" fetchpriority="high" alt="Botellas de Asti y Ménage à Trois en una bolsa transparente con bordes rojos y dos moños, junto a la chimenea y el árbol de Navidad">
+    </figure>
+  </section>
+
+  <section class="regalo" id="regalo">
+    <div class="regalo-video">
+      <video id="v-detalle" src="assets/video/detalle.mp4" poster="assets/video/detalle.webp" width="720" height="1280" muted loop playsinline preload="metadata" aria-label="Recorrido de cerca por el regalo: moños, botellas y botanas"></video>
+      <button class="control" type="button" data-video="v-detalle" aria-label="Reproducir video"></button>
+    </div>
+    <div class="regalo-texto">
+      <h2>Llega envuelto, listo para regalar</h2>
+      <p>Tú eliges el día. Nosotros llevamos las botellas ya arregladas, sin que tengas que buscar papel, bolsa ni listón.</p>
+      <ul class="incluye">
+        <li><h3>Asti Spumante</h3><p>Espumoso italiano, dulce y aromático. El del brindis.</p></li>
+        <li><h3>Ménage à Trois Red Blend</h3><p>Tinto californiano de mezcla, afrutado y suave. El de la cena.</p></li>
+        <li><h3>Bolsa de regalo</h3><p>Transparente, con bordes rojos y asas para llevarla en la mano.</p></li>
+        <li><h3>Moños de satín</h3><p>Rojos, uno para cada botella.</p></li>
+      </ul>
+      <a class="boton" href="#pedido">Pedir por <span data-precio>$570</span></a>
+    </div>
+  </section>
+
+  <section class="cine" aria-label="Video del regalo">
+    <video id="v-fiesta" src="assets/video/fiesta.mp4" poster="assets/video/fiesta.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="Las botellas con sus moños, trufas y pistaches sobre una mesa navideña"></video>
+    <div class="cine-controles">
+      <button class="control" type="button" data-video="v-fiesta" aria-label="Reproducir video"></button>
+      <button class="control sonido" type="button" id="sonido" aria-pressed="false">Activar sonido</button>
+    </div>
+  </section>
+
+  <section class="maridaje" id="maridaje">
+    <h2>Qué servir con cada botella</h2>
+    <div class="vinos">
+      <article class="vino tinto">
+        <img class="botella" src="assets/img/menage.webp" width="444" height="1267" loading="lazy" alt="Botella de Ménage à Trois Red Blend con moño rojo y corona de romero">
+        <div>
+          <h3>Ménage à Trois</h3>
+          <p class="para">Para los platos principales</p>
+          <ul>
+            <li>Pavo asado relleno con salsa de arándanos</li>
+            <li>Jamón glaseado y lomo de cerdo al horno</li>
+            <li>Carnes rojas asadas y estofados</li>
+            <li>Tabla de quesos maduros y embutidos</li>
+          </ul>
+        </div>
+        <img class="plato" src="assets/img/salado.webp" width="830" height="307" loading="lazy" alt="Jamón glaseado en rebanadas y tabla de quesos">
+      </article>
+      <article class="vino espumoso">
+        <img class="botella" src="assets/img/asti.webp" width="599" height="1469" loading="lazy" alt="Botella de Asti en bolsa transparente con moño rojo">
+        <div>
+          <h3>Asti Spumante</h3>
+          <p class="para">Para el brindis y los postres</p>
+          <ul>
+            <li>Panettone y roscón navideño</li>
+            <li>Turrones y mazapanes</li>
+            <li>Trufas de chocolate y bombones</li>
+            <li>Frutos secos y tartas de frutas</li>
+          </ul>
+        </div>
+        <img class="plato" src="assets/img/dulce.webp" width="749" height="443" loading="lazy" alt="Panettone con pasas y trufas de chocolate">
+      </article>
+    </div>
+  </section>
+
+  <section class="entrega" id="entrega">
+    <h2>De nuestra mesa a la tuya</h2>
+    <ol>
+      <li><img src="assets/img/elegir.webp" width="504" height="504" loading="lazy" alt="Las dos botellas sobre una mesa con nueces y trufas"><h3>Haces tu pedido</h3><p>Eliges cuántos regalos quieres, el día y la dirección.</p></li>
+      <li><img src="assets/img/envolver.webp" width="504" height="504" loading="lazy" alt="Manos atando un moño rojo en la bolsa del Asti"><h3>Atamos los moños</h3><p>Confirmamos contigo por WhatsApp y preparamos tu regalo.</p></li>
+      <li><img src="assets/img/entregar.webp" width="504" height="504" loading="lazy" alt="Manos levantando la bolsa de regalo por el asa"><h3>Lo llevamos</h3><p>A tu casa, o directo a la de quien quieras sorprender.</p></li>
+    </ol>
+  </section>
+
+  <section class="pedido" id="pedido">
+    <div class="pedido-intro">
+      <h2>Haz tu pedido</h2>
+      <p>Llena tus datos y preparamos el mensaje para enviarlo por WhatsApp. Ahí confirmamos disponibilidad, costo de envío y forma de pago.</p>
+      <img src="assets/img/escena.webp" width="1800" height="1350" loading="lazy" alt="Las dos botellas arregladas en una sala con árbol y chimenea encendida">
+    </div>
+
+    <form id="formulario" novalidate>
+      <p class="aviso" id="aviso-config" hidden>Aviso para la tienda: falta tu número de WhatsApp en <code>config.js</code>. Mientras tanto, los pedidos solo se pueden copiar.</p>
+
+      <div class="campo cantidad">
+        <label for="cantidad">¿Cuántos regalos?</label>
+        <div class="contador">
+          <button type="button" id="menos" aria-label="Quitar un regalo">−</button>
+          <input id="cantidad" name="cantidad" type="number" inputmode="numeric" min="1" value="1">
+          <button type="button" id="mas" aria-label="Agregar un regalo">+</button>
+        </div>
+      </div>
+
+      <fieldset class="campo">
+        <legend>¿Qué día lo entregamos?</legend>
+        <div class="dias" id="dias"></div>
+        <p class="error" id="e-fecha"></p>
+      </fieldset>
+
+      <div class="par">
+        <div class="campo"><label for="nombre">Tu nombre</label><input id="nombre" name="nombre" autocomplete="name" required aria-describedby="e-nombre"><p class="error" id="e-nombre"></p></div>
+        <div class="campo"><label for="colonia">Colonia y ciudad</label><input id="colonia" name="colonia" autocomplete="address-level2" required aria-describedby="e-colonia"><p class="error" id="e-colonia"></p></div>
+      </div>
+      <div class="campo"><label for="direccion">Calle, número y referencias</label><input id="direccion" name="direccion" autocomplete="street-address" required aria-describedby="e-direccion"><p class="error" id="e-direccion"></p></div>
+      <div class="campo"><label for="nota">Nota para tu pedido <span>(opcional)</span></label><textarea id="nota" name="nota" rows="2" maxlength="300" placeholder="Horario preferido, quién recibe…"></textarea></div>
+
+      <div class="campo">
+        <label class="mayor"><input id="mayor" name="mayor" type="checkbox" required aria-describedby="e-mayor"> <span>Soy mayor de 18 años, y quien recibe también.</span></label>
+        <p class="error" id="e-mayor"></p>
+      </div>
+
+      <div class="total">
+        <p><span id="desglose">1 regalo × $570</span><output id="total" for="cantidad">$570</output><small>Más envío, según tu zona</small></p>
+        <button class="boton claro" type="submit" id="enviar">Preparar pedido</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="preguntas" id="preguntas">
+    <h2>Antes de pedir</h2>
+    <dl>
+      <div><dt>¿Las botanas de las fotos vienen incluidas?</dt><dd>No. Las nueces, trufas, quesos y postres son ideas para acompañar los vinos. El regalo incluye las dos botellas, la bolsa y los moños.</dd></div>
+      <div><dt>¿Entregan en mi zona?</dt><dd>Mándanos tu pedido con colonia y ciudad. Te confirmamos si llegamos y cuánto cuesta el envío antes de que pagues.</dd></div>
+      <div><dt>¿Puedo enviarlo a otra persona?</dt><dd>Sí. Escribe la dirección de quien lo recibe y pon su nombre en la nota. Debe ser mayor de edad.</dd></div>
+      <div><dt>¿Hasta cuándo puedo pedir?</dt><dd>Hasta el <span id="fin">31 de diciembre</span>. Es un regalo solo de temporada, y cada fecha depende de la disponibilidad del día.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <svg viewBox="0 0 48 32" aria-hidden="true"><use href="#mono"/></svg>
+  <p class="cierre">Felices fiestas</p>
+  <nav aria-label="Pie de página"><a href="#regalo">El regalo</a><a href="#maridaje">Maridaje</a><a href="#entrega">Entrega</a><a href="#pedido">Pedido</a><a id="pie-wa" hidden>WhatsApp</a></nav>
+  <p class="legal">Venta exclusiva para mayores de 18 años. Evita el exceso. Si tomas, no manejes.</p>
+</footer>
+
+<dialog id="listo" aria-labelledby="listo-t">
+  <h2 id="listo-t">Tu pedido está listo</h2>
+  <p id="listo-p"></p>
+  <pre id="mensaje" tabindex="0"></pre>
+  <div class="acciones">
+    <a class="boton" id="ir-wa" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+    <button class="boton borde" type="button" id="copiar">Copiar pedido</button>
+    <button class="enlace" type="button" id="cerrar">Corregir datos</button>
+  </div>
+</dialog>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
